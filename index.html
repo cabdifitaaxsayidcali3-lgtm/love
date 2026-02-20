@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(-45deg,#ff4e50,#fc913a,#f9d423,#ff4e50);
+  background-size: 400% 400%;
+  animation: gradient 10s ease infinite;
+  text-align:center;
+  color:white;
+}
+
+@keyframes gradient{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.container{
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+p{
+  font-size:22px;
+  margin-bottom:40px;
+}
+
+button{
+  padding:15px 35px;
+  font-size:20px;
+  border:none;
+  border-radius:50px;
+  background:white;
+  color:#ff4e50;
+  cursor:pointer;
+  transition:0.4s;
+}
+
+button:hover{
+  background:#ffe6e6;
+  transform:scale(1.1);
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(30px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+<form action="page1.html">
+<div class="container">
+  <h1>Marwadeydii ❤️</h1>
+  <p>Qofka qalbigayga degan mar walba 💕</p>
+  <button onclick="goToPage()">Taabo Halkan 💌</button>
+</div>
+</form>
+
+<script>
+function goToPage(){
+  window.location.href = "page2.html";
+}
+</script>
+
+</body>
+</html>
